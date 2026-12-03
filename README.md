@@ -35,9 +35,9 @@ Write your own steps
 
 ## PROGRAM
 
-### Name:
+### Name:Tharun Kumar V
 
-### Register Number:
+### Register Number:212224240173
 
 ```python
 import pandas as pd
