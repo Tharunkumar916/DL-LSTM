@@ -9,26 +9,25 @@ To develop an LSTM-based model for recognizing the named entities in the text.
 ## DESIGN STEPS
 ### STEP 1: 
 
-Write your own steps
+Load data, create word/tag mappings, and group sentences.
 
 ### STEP 2: 
-
-
+Convert sentences to index sequences, pad to fixed length, and split into training/testing sets.
 
 ### STEP 3: 
-
+Define dataset and DataLoader for batching.
 
 
 ### STEP 4: 
-
+Build a bidirectional LSTM model for sequence tagging.
 
 
 ### STEP 5: 
-
+Train the model over multiple epochs, tracking loss.
 
 
 ### STEP 6: 
-
+Evaluate model accuracy, plot loss curves, and visualize predictions on a sample.
 
 
 
@@ -316,9 +315,13 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 ## Loss Vs Epoch Plot
 
 Include your plot here
+<img width="662" height="417" alt="image" src="https://github.com/user-attachments/assets/bb424a55-fbb7-43de-972c-511808c5dfff" />
+
 
 ### Sample Text Prediction
 Include your sample text prediction here
+<img width="512" height="336" alt="image" src="https://github.com/user-attachments/assets/467c5dad-7371-49f8-98c7-3a3cd6547e93" />
+
 
 ## RESULT
-Include your result here
+Thus, an LSTM-based model for recognizing the named entities in the text has been developed successfully.
